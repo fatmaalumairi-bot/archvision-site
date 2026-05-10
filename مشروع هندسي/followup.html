@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Follow-up</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        body{
+            background:#f4f6f9;
+            color:#333;
+        }
+
+        header{
+            background:#0f172a;
+            color:white;
+            padding:25px;
+            text-align:center;
+        }
+
+        nav{
+            background:#1e293b;
+            padding:15px;
+            text-align:center;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 15px;
+            font-weight:bold;
+        }
+
+        .container{
+            width:90%;
+            max-width:1100px;
+            margin:auto;
+            padding:40px 0;
+        }
+
+        .project-card{
+            background:white;
+            border-radius:15px;
+            padding:30px;
+            margin-bottom:30px;
+            box-shadow:0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .project-header{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            flex-wrap:wrap;
+            margin-bottom:20px;
+        }
+
+        .project-title{
+            color:#0f172a;
+        }
+
+        .status{
+            padding:10px 18px;
+            border-radius:20px;
+            color:white;
+            font-weight:bold;
+        }
+
+        .progress-status{
+            background:#2563eb;
+        }
+
+        .completed-status{
+            background:#10b981;
+        }
+
+        .progress-bar{
+            width:100%;
+            height:22px;
+            background:#e5e7eb;
+            border-radius:20px;
+            overflow:hidden;
+            margin:20px 0;
+        }
+
+        .progress{
+            height:100%;
+            background:#2563eb;
+            width:70%;
+            text-align:center;
+            color:white;
+            line-height:22px;
+            font-size:13px;
+        }
+
+        .stages{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+            gap:15px;
+            margin-top:25px;
+        }
+
+        .stage{
+            padding:18px;
+            border-radius:12px;
+            text-align:center;
+            font-weight:bold;
+            background:#e2e8f0;
+        }
+
+        .active{
+            background:#2563eb;
+            color:white;
+        }
+
+        .completed{
+            background:#10b981;
+            color:white;
+        }
+
+        .images{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:20px;
+            margin-top:30px;
+        }
+
+        .images img{
+            width:100%;
+            border-radius:12px;
+            height:220px;
+            object-fit:cover;
+        }
+
+        .notes{
+            margin-top:25px;
+            background:#f8fafc;
+            padding:20px;
+            border-radius:12px;
+        }
+
+        .notes h3{
+            margin-bottom:10px;
+            color:#0f172a;
+        }
+
+        footer{
+            background:#0f172a;
+            color:white;
+            text-align:center;
+            padding:20px;
+            margin-top:40px;
+        }
+
+    </style>
+
+</head>
+<body>
+
+<header style="display:flex; flex-direction:column; align-items:center; padding:25px; text-align:center;">
+
+    <img src="logo.png" alt="ArchVision Logo" 
+         style="width:80px; height:80px; border-radius:12px; margin-bottom:10px;">
+
+    <h1 style="margin:0;">ArchVision</h1>
+
+    <p style="margin:5px 0; color:#555;">
+        Engineering Consultancy System
+    </p>
+
+    <p style="margin-top:10px; font-size:16px; font-weight:bold; color:#0f172a;">
+        Follow Up Page
+    </p>
+
+</header>
+<nav>
+    <a href="index.html">Home</a>
+    <a href="login.html">Login</a>
+    <a href="profile.html">Profile</a>
+    <a href="services.html">Services</a>
+    <a href="request.html">Request</a>
+    <a href="followup.html">Follow-up</a>
+    <a href="chat.html">Chat</a>
+    <a href="booking.html">Booking</a>
+    <a href="payment.html">Payment</a>
+    <a href="projects.html">Portfolio</a>
+    <a href="notifications.html">Notifications</a>
+    <a href="reviews.html">Reviews</a>
+    <a href="contact.html">Contact</a>
+</nav>
+<div class="container">
+
+    <div class="project-card">
+
+        <div class="project-header">
+            <div>
+                <h2 class="project-title">Modern Villa Project</h2>
+                <p>Project ID: #2541</p>
+            </div>
+
+            <div class="status progress-status">
+                In Progress
+            </div>
+        </div>
+
+        <h3>Completion Percentage</h3>
+
+        <div class="progress-bar">
+            <div class="progress">70%</div>
+        </div>
+
+        <h3>Project Stages</h3>
+
+        <div class="stages">
+
+            <div class="stage completed">
+                Order Received
+            </div>
+
+            <div class="stage completed">
+                Under Design
+            </div>
+
+            <div class="stage active">
+                In Progress
+            </div>
+
+            <div class="stage">
+                Reviewed
+            </div>
+
+            <div class="stage">
+                Completed
+            </div>
+
+        </div>
+
+        <div class="notes">
+            <h3>Engineer Notes</h3>
+
+            <p>
+                The architectural layout has been completed successfully.
+                Currently working on interior detailing and final 3D visualization.
+            </p>
+
+            <br>
+
+            <p>
+                Expected Delivery Date:
+                <strong>20 June 2026</strong>
+            </p>
+        </div>
+
+        <h3 style="margin-top:30px;">Project Update Images</h3>
+
+        <div class="images">
+
+            <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2">
+
+            <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85">
+
+            <img src="https://images.unsplash.com/photo-1494526585095-c41746248156">
+
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    All Rights Reserved © 2026
+</footer>
+
+</body>
+</html>

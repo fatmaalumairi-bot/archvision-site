@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Client Profile</title>
+    <style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+body{
+    background:#f4f6f9;
+    color:#333;
+}
+
+header{
+    background:#0f172a;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+nav{
+    background:#1e293b;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+.container{
+    width:90%;
+    margin:auto;
+    padding:40px 0;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    margin-bottom:25px;
+    border-radius:12px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+h1,h2,h3{
+    margin-bottom:15px;
+}
+
+header h1{
+    color:white;
+}
+
+p{
+    line-height:1.8;
+}
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    background:#2563eb;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+    margin-top:10px;
+}
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+input, textarea, select{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+button{
+    padding:12px 20px;
+    background:#2563eb;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+img{
+    width:100%;
+    border-radius:10px;
+}
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+.status{
+    padding:10px;
+    border-radius:6px;
+    margin-top:10px;
+    color:white;
+}
+.received{background:#f59e0b;}
+.design{background:#3b82f6;}
+.progress{background:#8b5cf6;}
+.completed{background:#10b981;}
+</style>
+</head>
+<body>
+
+<header style="display:flex; flex-direction:column; align-items:center; padding:25px; text-align:center;">
+
+    <img src="logo.png" alt="ArchVision Logo" 
+         style="width:80px; height:80px; border-radius:12px; margin-bottom:10px;">
+
+    <h1 style="margin:0;">ArchVision</h1>
+
+    <p style="margin:5px 0; color:#555;">
+        Engineering Consultancy System
+    </p>
+
+    <p style="margin-top:10px; font-size:16px; font-weight:bold; color:#0f172a;">
+        Portfolio
+    </p>
+
+</header>
+<nav>
+    <a href="index.html">Home</a>
+    <a href="login.html">Login</a>
+    <a href="profile.html">Profile</a>
+    <a href="services.html">Services</a>
+    <a href="request.html">Request</a>
+    <a href="followup.html">Follow-up</a>
+    <a href="chat.html">Chat</a>
+    <a href="booking.html">Booking</a>
+    <a href="payment.html">Payment</a>
+    <a href="projects.html">Portfolio</a>
+    <a href="notifications.html">Notifications</a>
+    <a href="reviews.html">Reviews</a>
+    <a href="contact.html">Contact</a>
+</nav>
+<div class="container">
+
+    <div class="card">
+        <h2>Client Information</h2>
+        <p>Name: Ahmed Ali</p>
+        <p>Email: ahmed@email.com</p>
+        <p>Phone: +968 99999999</p>
+    </div>
+ <div class="card">
+        <h2>Projects</h2>
+        <ul>
+            <li>Villa Design</li>
+            <li>Interior Design</li>
+        </ul>
+    </div>
+ <div class="card">
+        <h2>Invoices & Payments</h2>
+        <p>Total Paid: 1500 OMR</p>
+    </div>
+
+</div>
+
+</body>
+</html>

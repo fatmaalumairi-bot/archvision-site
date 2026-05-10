@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electronic Payment</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        body{
+            background:#f1f5f9;
+            color:#333;
+        }
+
+        header{
+            background:#0f172a;
+            color:white;
+            text-align:center;
+            padding:25px;
+        }
+
+        nav{
+            background:#1e293b;
+            padding:15px;
+            text-align:center;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 15px;
+            font-weight:bold;
+        }
+
+        .container{
+            width:90%;
+            max-width:1000px;
+            margin:40px auto;
+        }
+
+        .payment-box{
+            background:white;
+            padding:35px;
+            border-radius:15px;
+            box-shadow:0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .payment-box h2{
+            margin-bottom:20px;
+            color:#0f172a;
+        }
+
+        .invoice{
+            background:#f8fafc;
+            padding:20px;
+            border-radius:12px;
+            margin-bottom:25px;
+        }
+
+        .invoice h3{
+            margin-bottom:10px;
+        }
+
+        .amount{
+            font-size:22px;
+            color:#2563eb;
+            font-weight:bold;
+        }
+
+        .methods{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+            gap:20px;
+            margin-top:20px;
+        }
+
+        .method{
+            background:#f8fafc;
+            padding:20px;
+            border-radius:12px;
+            text-align:center;
+            border:2px solid transparent;
+            cursor:pointer;
+            transition:0.3s;
+        }
+
+        .method:hover{
+            border-color:#2563eb;
+        }
+
+        .method h3{
+            color:#0f172a;
+            margin-bottom:10px;
+        }
+
+        .btn{
+            width:100%;
+            background:#2563eb;
+            color:white;
+            border:none;
+            padding:15px;
+            border-radius:10px;
+            margin-top:25px;
+            font-size:16px;
+            cursor:pointer;
+            transition:0.3s;
+        }
+
+        .btn:hover{
+            background:#1d4ed8;
+        }
+
+        .history{
+            margin-top:30px;
+        }
+
+        .history table{
+            width:100%;
+            border-collapse:collapse;
+            background:white;
+            border-radius:12px;
+            overflow:hidden;
+            box-shadow:0 4px 10px rgba(0,0,0,0.08);
+        }
+
+        .history th,
+        .history td{
+            padding:15px;
+            text-align:center;
+            border-bottom:1px solid #e5e7eb;
+        }
+
+        .history th{
+            background:#0f172a;
+            color:white;
+        }
+
+        footer{
+            background:#0f172a;
+            color:white;
+            text-align:center;
+            padding:20px;
+            margin-top:40px;
+        }
+
+    </style>
+
+</head>
+<body>
+
+<header style="display:flex; flex-direction:column; align-items:center; padding:25px; text-align:center;">
+
+    <img src="logo.png" alt="ArchVision Logo" 
+         style="width:80px; height:80px; border-radius:12px; margin-bottom:10px;">
+
+    <h1 style="margin:0;">ArchVision</h1>
+
+    <p style="margin:5px 0; color:#555;">
+        Engineering Consultancy System
+    </p>
+
+    <p style="margin-top:10px; font-size:16px; font-weight:bold; color:#0f172a;">
+        Payment Page
+    </p>
+
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="login.html">Login</a>
+    <a href="profile.html">Profile</a>
+    <a href="services.html">Services</a>
+    <a href="request.html">Request</a>
+    <a href="followup.html">Follow-up</a>
+    <a href="chat.html">Chat</a>
+    <a href="booking.html">Booking</a>
+    <a href="payment.html">Payment</a>
+    <a href="projects.html">Portfolio</a>
+    <a href="notifications.html">Notifications</a>
+    <a href="reviews.html">Reviews</a>
+    <a href="contact.html">Contact</a>
+</nav>
+<div class="container">
+
+    <div class="payment-box">
+
+        <h2>Invoice Details</h2>
+
+        <div class="invoice">
+            <h3>Invoice #1025</h3>
+            <p>Service: Architectural Design</p>
+            <p class="amount">Amount: 500 OMR</p>
+        </div>
+
+        <h2>Select Payment Method</h2>
+
+        <div class="methods">
+
+            <div class="method">
+                <h3>Credit Card</h3>
+                <p>Visa / MasterCard</p>
+            </div>
+
+            <div class="method">
+                <h3>Bank Transfer</h3>
+                <p>Direct bank payment</p>
+            </div>
+
+            <div class="method">
+                <h3>Wallet</h3>
+                <p>Apple Pay / Google Pay</p>
+            </div>
+
+        </div>
+
+        <button class="btn">
+            Pay Now
+        </button>
+
+    </div>
+
+    <div class="history">
+
+        <h2>Payment History</h2>
+
+        <table>
+
+            <tr>
+                <th>Invoice</th>
+                <th>Service</th>
+                <th>Amount</th>
+                <th>Status</th>
+            </tr>
+
+            <tr>
+                <td>#1021</td>
+                <td>Interior Design</td>
+                <td>300 OMR</td>
+                <td>Paid</td>
+            </tr>
+
+            <tr>
+                <td>#1025</td>
+                <td>Architectural Design</td>
+                <td>500 OMR</td>
+                <td>Pending</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+</div>
+
+<footer>
+    All Rights Reserved © 2026
+</footer>
+
+</body>
+</html>

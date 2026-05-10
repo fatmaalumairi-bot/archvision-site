@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notifications</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        body{
+            background:#f1f5f9;
+            color:#333;
+        }
+
+        header{
+            background:#0f172a;
+            color:white;
+            text-align:center;
+            padding:25px;
+        }
+
+        nav{
+            background:#1e293b;
+            padding:15px;
+            text-align:center;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 15px;
+            font-weight:bold;
+        }
+
+        .container{
+            width:90%;
+            max-width:900px;
+            margin:40px auto;
+        }
+
+        .title{
+            text-align:center;
+            margin-bottom:30px;
+        }
+
+        .title h2{
+            color:#0f172a;
+        }
+
+        .notification-card{
+            background:white;
+            padding:20px;
+            margin-bottom:15px;
+            border-radius:12px;
+            box-shadow:0 4px 10px rgba(0,0,0,0.08);
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            transition:0.3s;
+        }
+
+        .notification-card:hover{
+            transform:translateY(-3px);
+        }
+
+        .notification-text{
+            max-width:70%;
+        }
+
+        .notification-text h3{
+            color:#0f172a;
+            margin-bottom:5px;
+        }
+
+        .notification-text p{
+            font-size:14px;
+            color:#555;
+        }
+
+        .time{
+            font-size:12px;
+            color:#888;
+            text-align:right;
+        }
+
+        .badge{
+            background:#2563eb;
+            color:white;
+            padding:5px 10px;
+            border-radius:20px;
+            font-size:12px;
+        }
+
+        .new{
+            border-left:5px solid #2563eb;
+        }
+
+        .update{
+            border-left:5px solid #f59e0b;
+        }
+
+        .done{
+            border-left:5px solid #10b981;
+        }
+
+        footer{
+            background:#0f172a;
+            color:white;
+            text-align:center;
+            padding:20px;
+            margin-top:40px;
+        }
+
+    </style>
+
+</head>
+<body>
+
+<header style="display:flex; flex-direction:column; align-items:center; padding:25px; text-align:center;">
+
+    <img src="logo.png" alt="ArchVision Logo" 
+         style="width:80px; height:80px; border-radius:12px; margin-bottom:10px;">
+
+    <h1 style="margin:0;">ArchVision</h1>
+
+    <p style="margin:5px 0; color:#555;">
+        Engineering Consultancy System
+    </p>
+
+    <p style="margin-top:10px; font-size:16px; font-weight:bold; color:#0f172a;">
+        Notifications
+    </p>
+
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="login.html">Login</a>
+    <a href="profile.html">Profile</a>
+    <a href="services.html">Services</a>
+    <a href="request.html">Request</a>
+    <a href="followup.html">Follow-up</a>
+    <a href="chat.html">Chat</a>
+    <a href="booking.html">Booking</a>
+    <a href="payment.html">Payment</a>
+    <a href="projects.html">Portfolio</a>
+    <a href="notifications.html">Notifications</a>
+    <a href="reviews.html">Reviews</a>
+    <a href="contact.html">Contact</a>
+</nav>
+<div class="container">
+
+    <div class="title">
+        <h2>Your Notifications</h2>
+    </div>
+
+    <div class="notification-card new">
+
+        <div class="notification-text">
+            <h3>New Request Accepted</h3>
+            <p>Your engineering request has been accepted by the team.</p>
+        </div>
+
+        <div>
+            <span class="badge">New</span>
+            <div class="time">10 min ago</div>
+        </div>
+
+    </div>
+
+    <div class="notification-card update">
+
+        <div class="notification-text">
+            <h3>Project Update</h3>
+            <p>Your villa design project has reached 70% completion.</p>
+        </div>
+
+        <div>
+            <span class="badge">Update</span>
+            <div class="time">2 hours ago</div>
+        </div>
+
+    </div>
+
+    <div class="notification-card done">
+
+        <div class="notification-text">
+            <h3>Stage Completed</h3>
+            <p>Interior design phase has been completed successfully.</p>
+        </div>
+
+        <div>
+            <span class="badge">Done</span>
+            <div class="time">Yesterday</div>
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    All Rights Reserved © 2026
+</footer>
+
+</body>
+</html>
